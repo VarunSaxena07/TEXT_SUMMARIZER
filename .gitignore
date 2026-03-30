@@ -1,0 +1,33 @@
+# 🔥 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📓 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🧪 Virtual environment (DO NOT PUSH THIS 😭)
+.venv/
+venv/
+env/
+.virtual_documents/
+
+# 🧠 Model files (usually heavy)
+saved_summary_model/
+
+# 📊 Dataset files (optional: ignore if large)
+*.csv
+
+# 🗂 OS files
+.DS_Store
+Thumbs.db
+
+# 🔐 Environment variables
+.env
+
+# ⚙️ VS Code settings (optional)
+.vscode/
+
+# 📝 Logs
+*.log
